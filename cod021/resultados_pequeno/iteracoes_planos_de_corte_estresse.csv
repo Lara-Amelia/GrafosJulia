@@ -1,0 +1,6 @@
+iteracao,cenarios_no_mestre,LB,UB,gap,pior_cenario
+1,histórico,0.01993511858133258,0.02640672510925329,0.006471606527920708,estresse tecnologia
+2,"histórico, estresse tecnologia",0.024041548911195046,0.028296830667941753,0.0023651761980582435,estresse petróleo
+3,"histórico, estresse tecnologia, estresse petróleo",0.024542850257939116,0.027878319858780375,0.0018638748513141734,estresse consumo
+4,"histórico, estresse tecnologia, estresse petróleo, estresse consumo",0.02492170643050587,0.02712843935861996,0.0014850186787474205,estresse bancos
+5,"histórico, estresse tecnologia, estresse petróleo, estresse consumo, estresse bancos",0.025020801639512986,0.025020801660619825,2.110683849920747e-11,estresse bancos
