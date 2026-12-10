@@ -1,0 +1,100 @@
+┌ Warning: Assignment to `tl` in soft scope is ambiguous because a global variable by the same name exists: `tl` will be treated as a new local. Disambiguate by using `local tl` to suppress this warning or `global tl` to assign to the existing global variable.
+└ @ ~/grafosJulia/GrafosJulia/integerModel/model.jl:343
+Sets: RAND3  |  instances: 30 (25 solved to optimality by the exact method)  |  already in CSV: 0
+Output: /home/lara/grafosJulia/GrafosJulia/integerModel/resultsExact/results_RAND3.csv  |  time limit: 1800.0s  |  threads: 6
+Set parameter Username
+Set parameter LicenseID to value 2883321
+Academic license - for non-commercial use only - expires 2027-11-10
+Set parameter TimeLimit to value 10
+Set parameter Threads to value 6
+[1/30] RAND3/10_0.01.txt ... Set parameter TimeLimit to value 1800
+Set parameter Threads to value 6
+model LB=2 (OPTIMAL), exact best=2, time=0.0s
+[2/30] RAND3/10_0.03.txt ... Set parameter TimeLimit to value 1800
+Set parameter Threads to value 6
+model LB=2 (OPTIMAL), exact best=3, time=0.0s
+[3/30] RAND3/10_0.05.txt ... Set parameter TimeLimit to value 1800
+Set parameter Threads to value 6
+model LB=3 (OPTIMAL), exact best=3, time=0.0s
+[4/30] RAND3/10_0.10.txt ... Set parameter TimeLimit to value 1800
+Set parameter Threads to value 6
+model LB=4 (OPTIMAL), exact best=4, time=0.0s
+[5/30] RAND3/10_0.20.txt ... Set parameter TimeLimit to value 1800
+Set parameter Threads to value 6
+model LB=5 (OPTIMAL), exact best=5, time=0.0s
+[6/30] RAND3/10_0.30.txt ... Set parameter TimeLimit to value 1800
+Set parameter Threads to value 6
+model LB=6 (OPTIMAL), exact best=7, time=0.0s
+[7/30] RAND3/20_0.01.txt ... Set parameter TimeLimit to value 1800
+Set parameter Threads to value 6
+model LB=2 (OPTIMAL), exact best=3, time=0.0s
+[8/30] RAND3/20_0.03.txt ... Set parameter TimeLimit to value 1800
+Set parameter Threads to value 6
+model LB=4 (OPTIMAL), exact best=4, time=0.0s
+[9/30] RAND3/20_0.05.txt ... Set parameter TimeLimit to value 1800
+Set parameter Threads to value 6
+model LB=5 (OPTIMAL), exact best=5, time=0.0s
+[10/30] RAND3/20_0.10.txt ... Set parameter TimeLimit to value 1800
+Set parameter Threads to value 6
+model LB=7 (OPTIMAL), exact best=7, time=0.0s
+[11/30] RAND3/20_0.20.txt ... Set parameter TimeLimit to value 1800
+Set parameter Threads to value 6
+model LB=9 (OPTIMAL), exact best=10, time=0.0s
+[12/30] RAND3/20_0.30.txt ... Set parameter TimeLimit to value 1800
+Set parameter Threads to value 6
+model LB=12 (OPTIMAL), exact best=14, time=0.1s
+[13/30] RAND3/30_0.01.txt ... Set parameter TimeLimit to value 1800
+Set parameter Threads to value 6
+model LB=4 (OPTIMAL), exact best=4, time=0.0s
+[14/30] RAND3/30_0.03.txt ... Set parameter TimeLimit to value 1800
+Set parameter Threads to value 6
+model LB=6 (OPTIMAL), exact best=6, time=0.0s
+[15/30] RAND3/30_0.05.txt ... Set parameter TimeLimit to value 1800
+Set parameter Threads to value 6
+model LB=7 (OPTIMAL), exact best=8, time=0.0s
+[16/30] RAND3/30_0.10.txt ... Set parameter TimeLimit to value 1800
+Set parameter Threads to value 6
+model LB=10 (OPTIMAL), exact best=10, time=0.0s
+[17/30] RAND3/30_0.20.txt ... Set parameter TimeLimit to value 1800
+Set parameter Threads to value 6
+model LB=14 (OPTIMAL), exact best=17, time=0.1s
+[18/30] RAND3/30_0.30.txt ... Set parameter TimeLimit to value 1800
+Set parameter Threads to value 6
+model LB=18 (OPTIMAL), exact best=24, time=0.3s
+[19/30] RAND3/40_0.01.txt ... Set parameter TimeLimit to value 1800
+Set parameter Threads to value 6
+model LB=4 (OPTIMAL), exact best=5, time=0.0s
+[20/30] RAND3/40_0.10.txt ... Set parameter TimeLimit to value 1800
+Set parameter Threads to value 6
+model LB=13 (OPTIMAL), exact best=14, time=0.0s
+[21/30] RAND3/40_0.20.txt ... Set parameter TimeLimit to value 1800
+Set parameter Threads to value 6
+model LB=18 (OPTIMAL), exact best=24, time=0.5s
+[22/30] RAND3/40_0.30.txt ... Set parameter TimeLimit to value 1800
+Set parameter Threads to value 6
+model LB=23 (OPTIMAL), exact best=35, time=0.6s
+[23/30] RAND3/50_0.01.txt ... Set parameter TimeLimit to value 1800
+Set parameter Threads to value 6
+model LB=6 (OPTIMAL), exact best=6, time=0.0s
+[24/30] RAND3/50_0.20.txt ... Set parameter TimeLimit to value 1800
+Set parameter Threads to value 6
+model LB=23 (OPTIMAL), exact best=33, time=0.6s
+[25/30] RAND3/50_0.30.txt ... Set parameter TimeLimit to value 1800
+Set parameter Threads to value 6
+model LB=29 (OPTIMAL), exact best=48, time=1.0s
+[26/30] RAND3/40_0.03.txt ... Set parameter TimeLimit to value 1800
+Set parameter Threads to value 6
+model LB=7 (OPTIMAL), exact best=8, time=0.0s
+[27/30] RAND3/40_0.05.txt ... Set parameter TimeLimit to value 1800
+Set parameter Threads to value 6
+model LB=9 (OPTIMAL), exact best=10, time=0.0s
+[28/30] RAND3/50_0.03.txt ... Set parameter TimeLimit to value 1800
+Set parameter Threads to value 6
+model LB=9 (OPTIMAL), exact best=10, time=0.0s
+[29/30] RAND3/50_0.05.txt ... Set parameter TimeLimit to value 1800
+Set parameter Threads to value 6
+model LB=12 (OPTIMAL), exact best=12, time=0.0s
+[30/30] RAND3/50_0.10.txt ... Set parameter TimeLimit to value 1800
+Set parameter Threads to value 6
+model LB=16 (OPTIMAL), exact best=18, time=0.1s
+Done: /home/lara/grafosJulia/GrafosJulia/integerModel/resultsExact/results_RAND3.csv
