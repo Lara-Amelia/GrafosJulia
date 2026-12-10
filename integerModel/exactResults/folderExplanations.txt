@@ -1,0 +1,15 @@
+out -> acho que rodado no servidor testando as ordenacoes sem corte
+
+outCut1Local -> Cut1 rodado local, indset LP (acer)
+outGreedy -> Cut1 local, indset greedy
+
+outCut2 -> rodado no servidor
+
+outOld -> ?
+outMultiparameters -> Cut1 greedy, rodado local
+
+outRel -> saida (provavelmente ordering MAX) local sem corte
+relCut(1,2) -> relaxacao dos respectivos cortes, rodados local (nao q tempo importe)
+
+
+outCut3 -> corte 3, rodado local
